@@ -18,20 +18,23 @@
 
 # 👨🏻‍💻 Descrição do projeto 
 
-- SaaS gerador de orçamentos para prestadores de serviços, facilitando a criação e envio de propostas comerciais de forma rápida e profissional.
+- OrçaJá é uma plataforma moderna e completa para criação, gestão e aprovação de orçamentos empresariais. Desenvolvida com tecnologias de ponta, oferece uma experiência intuitiva tanto para empresas quanto para seus clientes.
 
 <br />
 
 # 🚀 Tecnologias
 
 - [TanStack](https://tanstack.com/)
+- [React 19](https://react.dev/blog/2024/12/05/react-19)
+- [Stripe](https://stripe.com/br)
 - [TypeScript](https://www.typescriptlang.org/)
-- [TailwindCSS](https://tailwindcss.com/)
+- [TailwindCSS v4](https://tailwindcss.com/)
 - [Shadcn UI](https://ui.shadcn.com/)
 - [Resend](https://resend.com/)
 - [Zod](https://zod.dev/)
 - [Motion](https://motion.dev/)
 - [Biomejs](https://biomejs.dev/)
+
 
 <br />
 
